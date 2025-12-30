@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("STUD.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.di {
+    background: linear-gradient(to right, #1edbe9, #a4d5e9);
+    padding: 25px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #d81132;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ff4f7a;
+}
+
+#message {
+    text-align: center;
+    margin: 10px;
+    font-weight: bold;
+}
